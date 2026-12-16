@@ -17,9 +17,9 @@ TIMEOUT_S = 30
 # Pins ggf. anpassen:
 #   ESP32 D1 mini + Matrix-Shield:  CLK = GPIO18 (D5), DIN = GPIO23 (D7)
 #   ESP8266 D1 mini:                CLK = GPIO14 (D5), DIN = GPIO13 (D7)
-display = tm1640.TM1640(clk=Pin(18), dio=Pin(23), brightness=3)
+display = tm1640.TM1640(clk=Pin(14), dio=Pin(13), brightness=3)
 
-# Falls das Symbol falsch herum erscheint, hier umstellen:
+
 SPIEGELN = False   # seitenverkehrt
 UMDREHEN = False   # auf dem Kopf
 DREHEN_90 = False  # um 90° gedreht
